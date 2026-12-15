@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,100:0f172a&height=180&section=header&text=Reyhan%20G%C3%B6kmen&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20Student%20%7C%20Full-Stack%20%26%20QA&descAlignY=58&descSize=16" width="100%" />
+<img src="./banner.jpg" width="100%" alt="Banner" />
 
 <p>
   <b>🚀 Building scalable Full-Stack web applications, clean UIs, and reliable software through QA.</b>
