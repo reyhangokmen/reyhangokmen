@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.jpg" width="100%" alt="Banner" />
+<img src="./banner.jpeg" width="100%" alt="Banner" />
 
 <p>
   <b>🚀 Building scalable Full-Stack web applications, clean UIs, and reliable software through QA.</b>
