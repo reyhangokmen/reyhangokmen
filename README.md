@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="./banner.jpeg" width="100%" alt="Banner" />
 
 <p>
   <b>🚀 Building scalable Full-Stack web applications, clean UIs, and reliable software through QA.</b>
@@ -18,7 +17,6 @@
   </a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=reyhangokmen&label=PROFILE%20VIEWS&color=1e3a5f&style=flat-square" alt="Profile Views" />
 
 </div>
 
