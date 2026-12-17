@@ -2,7 +2,7 @@
 
 
 <p>
-  <b>🚀 Building scalable Full-Stack web applications, clean UIs, and reliable software through QA.</b>
+  <b>Building scalable Full-Stack web applications, clean UIs, and reliable software through QA.</b>
 </p>
 
 <p>
